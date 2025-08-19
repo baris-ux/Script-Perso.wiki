@@ -34,10 +34,10 @@ Développer une solution en ligne de commande qui :
 
 # Contraintes
 - Fichiers CSV séparés par `;` encodés en UTF-8.
-- Aucune interface graphique.
 - Traitement rapide et fiable même avec gros volumes de données.
 
 # Critères de succès
 - Les fichiers sont consolidés sans perte d’information.
 - Les recherches donnent toujours les bons résultats.
 - Les rapports sont complets et lisibles.
+- 
