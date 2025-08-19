@@ -40,4 +40,4 @@ Développer une solution en ligne de commande qui :
 - Les fichiers sont consolidés sans perte d’information.
 - Les recherches donnent toujours les bons résultats.
 - Les rapports sont complets et lisibles.
-- 
+- Aucune interface graphique.
